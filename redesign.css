@@ -341,3 +341,6 @@ header .view-switch button{transition:color .25s ease,background .25s ease}
 
 /* Mobile dialog focus must not paint a ring around the close control. */
 @media(max-width:760px){#index-dialog .ix-close:focus{outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}}
+
+/* Mobile-only horizontal spacing; keep the bar and control heights. */
+@media(max-width:760px){body > header .filters #minimum,body > header .filters #limited{padding-inline:10px}}
